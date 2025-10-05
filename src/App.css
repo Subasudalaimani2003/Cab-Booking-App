@@ -1,0 +1,45 @@
+body, html {
+  margin: 0; padding: 0; height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: #f0f4f8;
+}
+
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  text-align: center;
+  padding: 10px;
+}
+
+form, .booking-list {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  width: 90%; padding: 10px; margin: 10px 0; border-radius: 8px; border: 1px solid #ccc; font-size: 16px;
+}
+
+button {
+  background: linear-gradient(135deg, #6C63FF, #8D77FF);
+  color: #fff; border: none; cursor: pointer; font-weight: bold; transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #5548C8, #6C63FF);
+}
+
+.booking-card {
+  background: #fff;
+  padding: 15px;
+  margin: 10px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}

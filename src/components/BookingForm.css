@@ -1,0 +1,72 @@
+.booking-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.form-card {
+  background-color: #f0f4f8;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+.form-card h2 {
+  text-align: center;
+  color: #333;
+}
+
+.form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-card input,
+.form-card select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.form-card button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.form-card button:hover {
+  background-color: #0056b3;
+}
+
+.booking-list {
+  margin-top: 20px;
+  width: 600px;
+}
+
+.booking-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.booking-list th,
+.booking-list td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.booking-list th {
+  background-color: #007bff;
+  color: white;
+}
